@@ -1,0 +1,510 @@
+{
+  "users": [
+    {
+      "id": "adm_2fd90699ea4ec5e6",
+      "email": "saddeqlashar809@gmail.com",
+      "passwordHash": "3ad2596ff848e0e6aa10211cc7968a85:5cefb47232079a2ecb1e05d97ec7aec9fdad40e9cc74e9089478c0d280510aec8444ae754b7ad97cf625b932b8be99f61abbcda7a27ecf3b1ec3b5536d01f219",
+      "role": "admin",
+      "status": "active",
+      "emailVerified": true,
+      "referralCode": "ADMN-A75EB6",
+      "referredBy": null,
+      "createdAt": "2026-12-26T14:55:49.345Z",
+      "lastLoginAt": "2026-12-26T14:55:49.345Z"
+    }
+  ],
+  "user_profiles": [
+    {
+      "userId": "adm_2fd90699ea4ec5e6",
+      "fullName": "Yasir Lashari",
+      "phone": "03176565198",
+      "city": "Pakistan",
+      "bio": "MUSE AI PK Administrator",
+      "languagePreference": "en",
+      "themePreference": "dark",
+      "updatedAt": "2026-12-26T14:57:03.473Z"
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "6f66f667a06227742c1a30db29fb98d052d2e1a5fc56f9f33aa80678cd8e4eca",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "createdAt": "2026-12-26T14:55:49.415Z",
+      "expiresAt": "2027-01-02T14:55:49.415Z"
+    }
+  ],
+  "password_resets": [],
+  "email_verifications": [],
+  "wallets": [
+    {
+      "userId": "adm_2fd90699ea4ec5e6",
+      "balance": 996,
+      "reserved": 0,
+      "totalPurchased": 0,
+      "totalSpent": 49,
+      "totalRefunded": 45,
+      "updatedAt": "2026-12-26T14:58:08.746Z"
+    }
+  ],
+  "credit_transactions": [
+    {
+      "id": "tx_9c5e1bf673b4b4a9",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "type": "refund",
+      "amount": 45,
+      "balanceAfter": 996,
+      "generationId": "gen_29acf0cb019722b9",
+      "toolId": "tool_video",
+      "idempotencyKey": "refund_gen_29acf0cb019722b9",
+      "description": "Automatic refund: AI Video Generator failed",
+      "createdAt": "2026-12-26T14:58:08.746Z"
+    },
+    {
+      "id": "tx_24447b1e312e1570",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "type": "usage",
+      "amount": -2,
+      "balanceAfter": 951,
+      "toolId": "tool_chat",
+      "generationId": "gen_00da599cffddd255",
+      "idempotencyKey": "idem_eef39cd6dcf329f7",
+      "description": "AI Chat request (2 credits)",
+      "createdAt": "2026-12-26T14:57:58.099Z"
+    },
+    {
+      "id": "tx_0b26d0c4f04bf683",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "type": "usage",
+      "amount": -45,
+      "balanceAfter": 953,
+      "toolId": "tool_video",
+      "generationId": "gen_29acf0cb019722b9",
+      "idempotencyKey": "idem_1cdb88e37045f6f3",
+      "description": "AI Video (16:9, 12s)",
+      "createdAt": "2026-12-26T14:57:34.523Z"
+    },
+    {
+      "id": "tx_f47f5e478bc7701f",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "type": "usage",
+      "amount": -2,
+      "balanceAfter": 998,
+      "toolId": "tool_chat",
+      "generationId": "gen_01c89c57cc47ec81",
+      "idempotencyKey": "idem_761627fa2f761401",
+      "description": "AI Chat request (2 credits)",
+      "createdAt": "2026-12-26T14:56:07.104Z"
+    },
+    {
+      "id": "tx_b1de2a7648c5ec8b",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "type": "admin_adjust",
+      "amount": 1000,
+      "balanceAfter": 1000,
+      "idempotencyKey": "adm_init_adm_2fd90699ea4ec5e6",
+      "description": "Initial administrator testing credits",
+      "createdAt": "2026-12-26T14:55:49.414Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan_starter",
+      "name": "Starter Offer",
+      "slug": "starter-offer",
+      "pricePkr": 10,
+      "durationDays": 7,
+      "credits": 200,
+      "creditsConfirmed": true,
+      "features": [
+        "200 shared AI credits across enabled tools",
+        "7-day workspace validity",
+        "AI Chat, Writing, Coding, PDF & Translation",
+        "Voice synthesis & download history"
+      ],
+      "recommended": false,
+      "enabled": true,
+      "createdAt": "2026-12-26T14:54:23.540Z",
+      "updatedAt": "2026-12-26T14:54:23.540Z"
+    },
+    {
+      "id": "plan_standard",
+      "name": "Standard Plan",
+      "slug": "standard-plan",
+      "pricePkr": 200,
+      "durationDays": 10,
+      "credits": 50000,
+      "creditsConfirmed": true,
+      "features": [
+        "50,000 shared AI credits across enabled tools",
+        "10-day high-volume creative validity",
+        "Priority access to multi-tool workspace",
+        "Full creation archive & invoice history"
+      ],
+      "recommended": true,
+      "enabled": true,
+      "createdAt": "2026-12-26T14:54:23.540Z",
+      "updatedAt": "2026-12-26T14:54:23.540Z"
+    },
+    {
+      "id": "plan_premium",
+      "name": "Premium Plan",
+      "slug": "premium-plan",
+      "pricePkr": 500,
+      "durationDays": 30,
+      "credits": 0,
+      "creditsConfirmed": false,
+      "creditsNote": "Pending admin confirmation: the requested monthly credit value (\"100,000 lakh credits\") is ambiguous. Configure the exact credit allocation in Admin Dashboard > Subscriptions before enabling checkout.",
+      "features": [
+        "30-day monthly subscription cycle",
+        "Admin-configurable monthly credit allocation",
+        "All studio tools as providers are enabled",
+        "Dedicated support ticket priority"
+      ],
+      "recommended": false,
+      "enabled": false,
+      "createdAt": "2026-12-26T14:54:23.540Z",
+      "updatedAt": "2026-12-26T14:54:23.540Z"
+    }
+  ],
+  "subscriptions": [],
+  "payment_methods": [
+    {
+      "id": "pm_jazzcash",
+      "name": "JazzCash",
+      "type": "jazzcash",
+      "accountTitle": "Configure in Admin Panel",
+      "accountNumber": "0300-0000000",
+      "instructions": "Send the exact PKR plan amount via JazzCash mobile account transfer. Enter the Transaction ID (TID) and upload your payment screenshot. Credits activate only after admin verification.",
+      "enabled": true
+    },
+    {
+      "id": "pm_easypaisa",
+      "name": "Easypaisa",
+      "type": "easypaisa",
+      "accountTitle": "Shafiq Ahmad",
+      "accountNumber": "03414229145",
+      "instructions": "Transfer the exact PKR plan amount via Easypaisa to Shafiq Ahmad (03414229145). Save your confirmation SMS/receipt, enter the Transaction ID (TID), and upload your receipt screenshot. Credits activate only after manual admin approval.",
+      "enabled": true
+    },
+    {
+      "id": "pm_bank",
+      "name": "Bank Transfer",
+      "type": "bank_transfer",
+      "bankName": "Meezan Bank / SadaPay (Configurable)",
+      "accountTitle": "Configure in Admin Panel",
+      "accountNumber": "PK00MEZN0000000000000000",
+      "instructions": "Complete an IBFT transfer from your Pakistani banking app using the account details configured by the administrator. Submit the bank reference ID and receipt screenshot for review.",
+      "enabled": true
+    }
+  ],
+  "payments": [],
+  "ai_tools": [
+    {
+      "id": "tool_chat",
+      "slug": "chat",
+      "name": "AI Chat Assistant",
+      "category": "Conversation",
+      "description": "Streaming multi-turn assistant with conversation history, file attachments, and Urdu/English fluency.",
+      "provider": "gemini",
+      "model": "gemini-helium",
+      "creditCost": 2,
+      "dailyLimit": 200,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/chat",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_writing",
+      "slug": "writing",
+      "name": "AI Writing Assistant",
+      "category": "Writing & Code",
+      "description": "Articles, blogs, YouTube scripts, captions, emails, product copy, grammar correction, and summaries.",
+      "provider": "gemini",
+      "model": "gemini-helium",
+      "creditCost": 4,
+      "dailyLimit": 100,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/writing",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_coding",
+      "slug": "coding",
+      "name": "AI Coding Assistant",
+      "category": "Writing & Code",
+      "description": "Generate, explain, debug, and review code across TypeScript, Python, JavaScript, PHP, C++, and SQL.",
+      "provider": "gemini",
+      "model": "gemini-helium",
+      "creditCost": 5,
+      "dailyLimit": 100,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/coding",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_pdf",
+      "slug": "pdf",
+      "name": "PDF Assistant",
+      "category": "Documents",
+      "description": "Upload PDF documents to ask questions, summarize key sections, extract text, and run analysis.",
+      "provider": "gemini",
+      "model": "gemini-helium",
+      "creditCost": 6,
+      "dailyLimit": 50,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/pdf",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_translation",
+      "slug": "translation",
+      "name": "Translation Tools",
+      "category": "Documents",
+      "description": "Multilingual translation covering Urdu, English, Russian, Arabic, Punjabi, Pashto, Sindhi, and more.",
+      "provider": "gemini",
+      "model": "gemini-helium",
+      "creditCost": 3,
+      "dailyLimit": 150,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/translation",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_voice",
+      "slug": "voice",
+      "name": "AI Voice Generator",
+      "category": "Audio",
+      "description": "Text-to-speech synthesis producing downloadable WAV audio across multiple studio voices and languages.",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash-lite-tts",
+      "creditCost": 8,
+      "dailyLimit": 50,
+      "enabled": true,
+      "requiresPaidKey": false,
+      "route": "/tools/voice",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_image",
+      "slug": "image",
+      "name": "AI Image Generator",
+      "category": "Visual",
+      "description": "Text-to-image synthesis with aspect ratio, resolution, and style controls. Requires billing-enabled key.",
+      "provider": "gemini_paid",
+      "model": "gemini-3.1-flash-lite-image",
+      "creditCost": 15,
+      "dailyLimit": 40,
+      "enabled": true,
+      "requiresPaidKey": true,
+      "route": "/tools/image",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_photo_editor",
+      "slug": "photo-editor",
+      "name": "AI Photo Editor",
+      "category": "Visual",
+      "description": "Browser-local resize, crop, brightness, contrast & filters plus AI prompt transform adapter.",
+      "provider": "hybrid_canvas",
+      "model": "gemini-3.1-flash-lite-image",
+      "creditCost": 12,
+      "dailyLimit": 40,
+      "enabled": true,
+      "requiresPaidKey": true,
+      "route": "/tools/photo-editor",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_video",
+      "slug": "video",
+      "name": "AI Video Generator",
+      "category": "Visual",
+      "description": "Text-to-video and image-to-video via Gemini Omni Flash (v1beta). Requires billing-enabled key.",
+      "provider": "gemini_paid",
+      "model": "gemini-omni-1.2-flash",
+      "creditCost": 45,
+      "dailyLimit": 10,
+      "enabled": true,
+      "requiresPaidKey": true,
+      "route": "/tools/video",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    },
+    {
+      "id": "tool_music",
+      "slug": "music",
+      "name": "AI Music Generator",
+      "category": "Audio",
+      "description": "Text-to-music composition with genre, mood, and instrumental options via Lyria 4. Requires billing-enabled key.",
+      "provider": "gemini_paid",
+      "model": "lyria-4",
+      "creditCost": 30,
+      "dailyLimit": 15,
+      "enabled": true,
+      "requiresPaidKey": true,
+      "route": "/tools/music",
+      "updatedAt": "2026-12-26T14:54:23.541Z"
+    }
+  ],
+  "ai_generations": [
+    {
+      "id": "gen_00da599cffddd255",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "toolId": "tool_chat",
+      "toolName": "AI Chat Assistant",
+      "model": "gemini-helium",
+      "prompt": "Urdu",
+      "params": {},
+      "status": "completed",
+      "creditsCharged": 2,
+      "creditsRefunded": 0,
+      "outputPreview": "خوش آمدید! اب ہم **اردو** میں بات کرتے ہیں۔\n\n**MUSE AI PK** آپ کی کیا مدد کر سکتا ہے؟ آپ مجھ سے کوڈنگ، کونٹینٹ کریئیشن، پڑھائی، یا کسی بھی ٹیک پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔ \n\nبتائیے، آج کیا سیکھنا یا بنانا ہے؟",
+      "createdAt": "2026-12-26T14:58:28.373Z"
+    },
+    {
+      "id": "gen_29acf0cb019722b9",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "toolId": "tool_video",
+      "toolName": "AI Video Generator",
+      "model": "gemini-omni-1.2-flash",
+      "prompt": "Running",
+      "params": {},
+      "status": "refunded",
+      "creditsCharged": 45,
+      "creditsRefunded": 45,
+      "errorMessage": "This model requires a billing-enabled API key or higher quota. Your credits have been refunded.",
+      "createdAt": "2026-12-26T14:58:08.747Z"
+    },
+    {
+      "id": "gen_01c89c57cc47ec81",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "toolId": "tool_chat",
+      "toolName": "AI Chat Assistant",
+      "model": "gemini-helium",
+      "prompt": "Hi",
+      "params": {},
+      "status": "completed",
+      "creditsCharged": 2,
+      "creditsRefunded": 0,
+      "outputPreview": "Hi! Welcome to **MUSE AI PK**. \n\nHow can I help you today? Feel free to ask in **English** or **Urdu**—whether it's about coding, content creation, studying, or tech projects.",
+      "createdAt": "2026-12-26T14:57:08.480Z"
+    }
+  ],
+  "generation_history": [
+    {
+      "id": "hist_52863bc671f7cc4d",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "generationId": "gen_00da599cffddd255",
+      "toolId": "tool_chat",
+      "toolName": "AI Chat Assistant",
+      "title": "Chat: Urdu",
+      "contentType": "text",
+      "textContent": "خوش آمدید! اب ہم **اردو** میں بات کرتے ہیں۔\n\n**MUSE AI PK** آپ کی کیا مدد کر سکتا ہے؟ آپ مجھ سے کوڈنگ، کونٹینٹ کریئیشن، پڑھائی، یا کسی بھی ٹیک پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔ \n\nبتائیے، آج کیا سیکھنا یا بنانا ہے؟",
+      "downloadCount": 0,
+      "createdAt": "2026-12-26T14:58:28.373Z"
+    },
+    {
+      "id": "hist_b12b69a71120e549",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "generationId": "gen_01c89c57cc47ec81",
+      "toolId": "tool_chat",
+      "toolName": "AI Chat Assistant",
+      "title": "Chat: Hi",
+      "contentType": "text",
+      "textContent": "Hi! Welcome to **MUSE AI PK**. \n\nHow can I help you today? Feel free to ask in **English** or **Urdu**—whether it's about coding, content creation, studying, or tech projects.",
+      "downloadCount": 0,
+      "createdAt": "2026-12-26T14:57:08.480Z"
+    }
+  ],
+  "chat_threads": [
+    {
+      "id": "chat_f8705a3f3ba33af2",
+      "userId": "adm_2fd90699ea4ec5e6",
+      "title": "Hi",
+      "model": "gemini-helium",
+      "messages": [
+        {
+          "id": "msg_92b92920c21203d4",
+          "role": "user",
+          "text": "Hi",
+          "createdAt": "2026-12-26T14:57:08.479Z"
+        },
+        {
+          "id": "msg_e184de3b87ae6765",
+          "role": "assistant",
+          "text": "Hi! Welcome to **MUSE AI PK**. \n\nHow can I help you today? Feel free to ask in **English** or **Urdu**—whether it's about coding, content creation, studying, or tech projects.",
+          "model": "gemini-helium",
+          "createdAt": "2026-12-26T14:57:08.479Z"
+        },
+        {
+          "id": "msg_e94be724d498ce3a",
+          "role": "user",
+          "text": "Urdu",
+          "createdAt": "2026-12-26T14:58:28.373Z"
+        },
+        {
+          "id": "msg_c06558078d0a9c06",
+          "role": "assistant",
+          "text": "خوش آمدید! اب ہم **اردو** میں بات کرتے ہیں۔\n\n**MUSE AI PK** آپ کی کیا مدد کر سکتا ہے؟ آپ مجھ سے کوڈنگ، کونٹینٹ کریئیشن، پڑھائی، یا کسی بھی ٹیک پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔ \n\nبتائیے، آج کیا سیکھنا یا بنانا ہے؟",
+          "model": "gemini-helium",
+          "createdAt": "2026-12-26T14:58:28.373Z"
+        }
+      ],
+      "createdAt": "2026-12-26T14:56:07.104Z",
+      "updatedAt": "2026-12-26T14:58:28.373Z"
+    }
+  ],
+  "referrals": [],
+  "notifications": [
+    {
+      "id": "notif_welcome_system",
+      "userId": "all",
+      "title": "Welcome to MUSE AI PK",
+      "message": "Explore AI Chat, Writing, Coding, PDF Assistant, Translation, and Voice Studio using your unified credit wallet.",
+      "kind": "info",
+      "readBy": [],
+      "createdAt": "2026-12-26T14:54:23.541Z"
+    }
+  ],
+  "support_tickets": [],
+  "coupons": [
+    {
+      "id": "coupon_launch",
+      "code": "MUSEPK50",
+      "credits": 50,
+      "maxUses": 500,
+      "usedBy": [],
+      "enabled": true,
+      "expiresAt": null,
+      "createdAt": "2026-12-26T14:54:23.541Z"
+    }
+  ],
+  "admin_settings": {
+    "siteName": "MUSE AI PK",
+    "tagline": "One Platform, Multiple AI Tools, One Credit Wallet",
+    "supportEmail": "support@museaipk.example",
+    "supportPhone": "+92 300 0000000",
+    "welcomeCredits": 100,
+    "referralRewardCredits": 50,
+    "maintenanceMode": false,
+    "announcementBanner": "",
+    "adminSetupComplete": true,
+    "updatedAt": "2026-12-26T14:55:49.345Z"
+  },
+  "audit_logs": [
+    {
+      "id": "audit_a3bac5bd57078217",
+      "actorId": "adm_2fd90699ea4ec5e6",
+      "actorEmail": "saddeqlashar809@gmail.com",
+      "action": "admin.bootstrap_setup",
+      "targetType": "user",
+      "targetId": "adm_2fd90699ea4ec5e6",
+      "details": "First-run admin account claimed and setup locked",
+      "createdAt": "2026-12-26T14:55:49.415Z"
+    }
+  ]
+}

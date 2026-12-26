@@ -1,0 +1,6 @@
+{
+  "name": "MUSE AI PK",
+  "description": "All-in-one AI workspace for Pakistan featuring AI Chat, Image, Video, Voice, Music, Photo Editing, Writing, Coding, PDF, and Translation tools with a centralized PKR credit wallet and admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
