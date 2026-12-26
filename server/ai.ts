@@ -1,7 +1,8 @@
 import { GoogleGenAI } from '@google/genai';
 
 function getApiKey(): string {
-  const key = (process.env.GEMINI_API_KEY ?? '').trim();
+  const raw = (process.env.GEMINI_API_KEY ?? '').trim();
+  const key = raw.replace(/^(['"])([\s\S]*)\1$/, '$2').trim();
   if (!key || key === 'MY_GEMINI_API_KEY') {
     return '';
   }

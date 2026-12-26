@@ -1,7 +1,8 @@
 {
   "functions": {
     "api/index.ts": {
-      "includeFiles": "data/muse-ai-pk.json"
+      "includeFiles": "data/muse-ai-pk.json",
+      "maxDuration": 60
     }
   },
   "rewrites": [
