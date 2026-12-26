@@ -15,13 +15,23 @@ import type {
   Wallet,
 } from './types.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const IS_VERCEL = Boolean(process.env.VERCEL);
+const BUNDLED_DATA_DIR = path.resolve(process.cwd(), 'data');
+const BUNDLED_DB_FILE = path.resolve(BUNDLED_DATA_DIR, 'muse-ai-pk.json');
+const DATA_DIR = IS_VERCEL ? path.join('/tmp', 'muse-ai-pk-data') : BUNDLED_DATA_DIR;
 export const UPLOADS_DIR = path.resolve(DATA_DIR, 'uploads');
 const DB_FILE = path.resolve(DATA_DIR, 'muse-ai-pk.json');
 
 function ensureDirs() {
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
   if (!fs.existsSync(UPLOADS_DIR)) fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+  if (IS_VERCEL && !fs.existsSync(DB_FILE) && fs.existsSync(BUNDLED_DB_FILE)) {
+    try {
+      fs.copyFileSync(BUNDLED_DB_FILE, DB_FILE);
+    } catch (err) {
+      console.error('Failed to seed Vercel database from bundled file:', err);
+    }
+  }
 }
 
 export function hashPassword(password: string): string {
@@ -617,6 +627,10 @@ export function getDb(): DatabaseSchema {
 export function saveDb(immediate = false): void {
   if (!dbCache) return;
   writeDirty = true;
+  if (IS_VERCEL) {
+    flushDbSync();
+    return;
+  }
   if (immediate) {
     if (writeTimer) {
       clearTimeout(writeTimer);

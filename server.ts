@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import zlib from 'node:zlib';
-import { createServer as createViteServer } from 'vite';
+import { fileURLToPath } from 'node:url';
 import {
   UPLOADS_DIR,
   awardSignupCreditsOnce,
@@ -467,7 +467,7 @@ async function runTextToolRoute(params: {
   }
 }
 
-async function startServer() {
+export function createApiApp() {
   getDb(); // Initialize DB on boot
   const app = express();
   app.set('trust proxy', 1);
@@ -1013,7 +1013,7 @@ async function startServer() {
       }
     }
 
-    const user = db.users.find((u) => u.email === email && u.role === 'admin');
+    const user = db.users.find((u) => u.email.toLowerCase() === email && u.role === 'admin');
     if (!user || !verifyPassword(password, user.passwordHash)) {
       return res.status(401).json({ error: 'Invalid administrator credentials.' });
     }
@@ -2405,8 +2405,15 @@ async function startServer() {
     res.status(404).json({ error: 'API endpoint not found.' });
   });
 
+  return app;
+}
+
+async function startServer() {
+  const app = createApiApp();
+
   // Vite middleware in development / static dist in production
   if (!isProduction) {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
@@ -2426,7 +2433,14 @@ async function startServer() {
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start MUSE AI PK server:', err);
-  process.exit(1);
-});
+const isDirectRun =
+  !process.env.VERCEL &&
+  Boolean(process.argv[1]) &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  startServer().catch((err) => {
+    console.error('Failed to start MUSE AI PK server:', err);
+    process.exit(1);
+  });
+}
