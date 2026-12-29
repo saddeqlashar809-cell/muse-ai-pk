@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import { PublicLayout } from './components/PublicLayout';
 import { WorkspaceShell } from './components/WorkspaceShell';
@@ -54,6 +54,39 @@ function RouteFallback() {
 function RouterView() {
   const { path, user } = useApp();
 
+  useEffect(() => {
+    const seoPages: Record<string, { title: string; description: string }> = {
+      '/tools/image': {
+        title: 'Free AI Image Generator Online | MUSE AI PK',
+        description: 'Create stunning AI images online with MUSE AI PK. Turn your creative ideas into images using our AI image generator.',
+      },
+      '/tools/video': {
+        title: 'Free AI Video Generator Online | MUSE AI PK',
+        description: 'Create amazing AI videos online with MUSE AI PK. Transform your creative ideas into videos using AI video generation tools.',
+      },
+      '/tools/chat': {
+        title: 'Free AI Chat Online | MUSE AI PK',
+        description: 'Chat with AI online using MUSE AI PK. Get answers, explore ideas and enjoy an intelligent AI chat experience.',
+      },
+    };
+
+    const seo = seoPages[path];
+
+    if (seo) {
+      document.title = seo.title;
+
+      let meta = document.querySelector('meta[name="description"]');
+
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('name', 'description');
+        document.head.appendChild(meta);
+      }
+
+      meta.setAttribute('content', seo.description);
+    }
+  }, [path]);
+  
   // Public marketing, auth, legal & support routes
   const publicRoutes: Record<string, () => React.ReactElement> = {
     '/': () => (
